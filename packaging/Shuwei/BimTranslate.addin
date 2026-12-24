@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<AddIns>
+  <AddIn Type="Application">
+    <Name>BimTranslateShuwei</Name>
+    <Assembly>BimTranslate.Shuwei\BimTranslate.Shuwei.dll</Assembly>
+    <FullClassName>BimTranslate.Shuwei.TranslateApplication</FullClassName>
+    <AddInId>8D5C7B2E-1F4A-4E9B-A3C6-7D2E9F0A1B45</AddInId>
+    <VendorId>GNA</VendorId>
+    <VendorDescription>Glodon NOVADesign Architecture</VendorDescription>
+    <AllowLoadingIntoExistingSession>false</AllowLoadingIntoExistingSession>
+  </AddIn>
+</AddIns>

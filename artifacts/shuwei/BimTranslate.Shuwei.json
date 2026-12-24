@@ -1,0 +1,6 @@
+{
+  "manifestVersion": "1.0",
+  "id": "8D5C7B2E-1F4A-4E9B-A3C6-7D2E9F0A1B45",
+  "mainDll": "./BimTranslate.Shuwei/BimTranslate.Shuwei.dll",
+  "entryCommand": "BimTranslate.Shuwei.TranslateCommand"
+}

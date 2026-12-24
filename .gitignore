@@ -1,0 +1,15 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+
+# 调试截图（非项目资产）
+image.png
+
+# 官方数维 SDK 二进制（受《数维房建 SDK 使用声明》约束，不进公开仓库）
+third_party/shuwei/*.dll
+
+# 构建过程中生成的部署暂存目录（由部署压缩包提供）
+artifacts/deploy_shuwei/

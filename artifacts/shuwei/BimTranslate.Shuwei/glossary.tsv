@@ -1,0 +1,6 @@
+# 自定义建筑术语词表（UTF-8，制表符分隔）
+# 格式：中文原文<TAB>English<TAB>Français<TAB>Español
+# 同名中文词条会覆盖内置词表；修改后重启插件或重新打开对话框即生效。
+幕墙龙骨	Curtain Wall Mullion	Ossature de mur-rideau	Perfil de muro cortina
+电动开启扇	Motorized Awning Window	Châssis ouvrant motorisé	Ventana proyectante motorizada
+装配式楼板	Prefabricated Floor Slab	Dalle préfabriquée	Losa prefabricada

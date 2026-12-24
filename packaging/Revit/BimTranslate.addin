@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+  <AddIn Type="Application">
+    <Name>BIM On-Click Translate</Name>
+    <Assembly>BimTranslate.Revit.dll</Assembly>
+    <AddInId>4F1A3B7C-2D9E-4C61-9A6B-8E5D7C1F2A30</AddInId>
+    <FullClassName>BimTranslate.Revit.TranslateApplication</FullClassName>
+    <VendorId>GLODON</VendorId>
+    <VendorDescription>Glodon BIM On-Click Translate for Autodesk Revit</VendorDescription>
+  </AddIn>
+</RevitAddIns>
